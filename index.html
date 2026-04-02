@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Чыпсымаа Олег | Портфолио-резюме</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Адаптивный header -->
+        <header class="header" id="header">
+            <div class="container header__container">
+                <a href="#" class="logo">AP</a>
+                <button class="mobile-nav-toggle" id="navToggle" aria-label="Меню">
+                    <span class="hamburger"></span>
+                </button>
+                <nav class="nav" id="navMenu">
+                    <ul class="nav__list">
+                        <li><a href="#about" class="nav__link">Обо мне</a></li>
+                        <li><a href="#experience" class="nav__link">Опыт</a></li>
+                        <li><a href="#skills" class="nav__link">Навыки</a></li>
+                        <li><a href="#projects" class="nav__link">Проекты</a></li>
+                        <li><a href="#contact" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero-секция с динамическим приветствием -->
+            <section class="hero" id="about">
+                <div class="container hero__container">
+                    <div class="hero__content">
+                        <span class="hero__greeting" id="greetingText">Привет, я</span>
+                        <h1 class="hero__title">Олег Чыпсымаа</h1>
+                        <p class="hero__subtitle">Frontend-разработчик · Без опыта</p>
+                        <p class="hero__description">Создаю адаптивные, быстрые и доступные веб-интерфейсы. Постоянно учусь и внедряю современные подходы.</p>
+                        <div class="hero__actions">
+                            <a href="#contact" class="btn btn--primary">Связаться</a>
+                            <button class="btn btn--outline" id="themeToggleBtn">Тёмная тема</button>
+                        </div>
+                    </div>
+                    <div class="hero__image">
+                        <img src="photo_2025-11-05_10-16-45.jpg" alt="Олег Чыпсымаа" class="profile-photo" id="profilePhoto">
+                    </div>
+                </div>
+            </section>
+
+            <!-- О себе + дополнительная информация -->
+            <section class="section">
+                <div class="container">
+                    <h2 class="section__title">О себе</h2>
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <p>Я студент из Санкт-Петербурга. Изучаю веб-разработку, сейчас осваиваю JavaScript. Добавляю искусственный интеллект в проекты, интересуюсь этой темой. В свободное время изучаю другие языки программирования, также очень интересуюсь базами данных.</p>
+                            <p>Люблю код, куда добавлены ИИ, доступность (a11y) и отзывчивый дизайн. Всегда открыт для интересных проектов и профессионального общения.</p>
+                        </div>
+                        <div class="about-details">
+                            <div class="info-chip">📍 Санкт-Петербург, РФ</div>
+                            <div class="info-chip">✉️ siriusly@bk.ru</div>
+                            <div class="info-chip">📱 +7 (952) 667-55-11</div>
+                            <div class="info-chip">🌐 Русский, English (B2)</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Опыт работы -->
+            <section class="section" id="experience">
+                <div class="container">
+                    <h2 class="section__title">Опыт работы</h2>
+                    <div class="timeline">
+                        <div class="timeline__item">
+                            <div class="timeline__year">2005 — н.в.</div>
+                            <div class="timeline__content">
+                                <h3>Frontend-разработчик · Digital Studio</h3>
+                                <p>:)</p>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- Образование -->
+            <section class="section">
+                <div class="container">
+                    <h2 class="section__title">Образование</h2>
+                    <div class="timeline">
+                        <div class="timeline__item">
+                            <div class="timeline__year">2012 — 2023</div>
+                            <div class="timeline__content">
+                                <h3>Лицей с математическим уклоном</h3>
+                                <p>Диплом без троек. Призёр всероссийских олимпиад. Тема проектной деятельности: "Теория вероятности"</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__year">2023 - 2027</div>
+                            <div class="timeline__content">
+                                <h3>СПбГУПТД · Институт информационных технологий и автоматизации</h3>
+                                <p>Направление: "Цифровые технологии в финансах". Диплом без отличия. Тема ВКР: "--"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Навыки (интерактивная сетка) -->
+            <section class="section" id="skills">
+                <div class="container">
+                    <h2 class="section__title">Навыки</h2>
+                    <div class="skills-grid" id="skillsGrid">
+                        <!-- Список навыков будет отрисован динамически через JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Проекты -->
+            <section class="section" id="projects">
+                <div class="container">
+                    <h2 class="section__title">Проекты</h2>
+                    <div class="projects-grid" id="projectsGrid">
+                        <!-- Проекты подгружаются из JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Контакты + форма обратной связи (JavaScript функционал) -->
+            <section class="section" id="contact">
+                <div class="container">
+                    <h2 class="section__title">Контакты</h2>
+                    <div class="contact-wrapper">
+                        <div class="contact-info">
+                            <p>Буду рад обсудить новые проекты, возможности или просто познакомиться. Пишите!</p>
+                            <ul class="contact-list">
+                                <li>📧 <a href="mailto:a.petrov@example.com">siriusly@bk.ru</a></li>
+                                <li>💼 <a href="#">Telegram: @deprsdkd</a></li>
+                                <li>🐙 <a href="#">GitHub: sser11</a></li>
+                                <li>🔗 <a href="#">LinkedIn (профиль)</a></li>
+                            </ul>
+                        </div>
+                        <form class="contact-form" id="feedbackForm">
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input type="text" id="name" name="name" required placeholder="Олег">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="siriusly@bk.ru">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Здравствуйте, заинтересовало ваше портфолио..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" id="submitBtn">Отправить сообщение</button>
+                            <p class="form-status" id="formStatus"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer с требованиями к нейросети, времени и JS функционалу -->
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__info">
+                    <p>&copy; 2026 Олег Чыпсымаа. Все права защищены.</p>
+                    <p>🤖 Нейросеть: <strong>DeepSeek (ChatGPT assistance)</strong> · Время выполнения: <strong>45 минут</strong></p>
+                    <p>⚡ JavaScript функционал: <strong>Интерактивная форма обратной связи (валидация, имитация отправки), динамическая смена темы, адаптивное мобильное меню, генерация списка навыков и проектов из JS, приветствие в зависимости от времени суток.</strong></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
